@@ -1,0 +1,63 @@
+
+.booking-page {
+    min-height: 75vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8eeeb;
+}
+
+.booking-card {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.booking-card h1 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.booking-service {
+    padding: 20px;
+    margin-bottom: 25px;
+    background: #fffaf7;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.booking-service h2 {
+    margin-bottom: 8px;
+}
+
+.booking-service p {
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.booking-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+.booking-submit {
+    width: 100%;
+}
+
+.booking-message {
+    text-align: center;
+    padding: 50px;
+}
+
+@media(max-width: 500px) {
+    .booking-card {
+        padding: 25px 20px;
+    }
+}

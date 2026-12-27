@@ -1,0 +1,136 @@
+
+.admin-tabs {
+    display: flex;
+    gap: 12px;
+    margin: 30px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.admin-tabs button {
+    padding: 13px 20px;
+    background: transparent;
+    border: none;
+    color: var(--text-light);
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+}
+
+.admin-tabs button.active-tab {
+    color: var(--primary-dark);
+    border-bottom-color: var(--primary);
+}
+
+.admin-section-heading {
+    font-size: 26px;
+    margin: 30px 0 20px;
+}
+
+.admin-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.admin-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.admin-item-info h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.admin-item-info p {
+    color: var(--text-light);
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.admin-item-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.admin-action {
+    padding: 9px 15px;
+    border-radius: 5px;
+    border: 1px solid;
+    background: white;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.confirm-action {
+    color: var(--success);
+    border-color: var(--success);
+}
+
+.confirm-action:hover {
+    background: var(--success);
+    color: white;
+}
+
+.reject-action {
+    color: var(--danger);
+    border-color: var(--danger);
+}
+
+.reject-action:hover {
+    background: var(--danger);
+    color: white;
+}
+
+.service-admin-form {
+    max-width: 650px;
+    padding: 30px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.service-admin-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.service-admin-form .primary-btn {
+    margin-right: 10px;
+}
+
+.admin-cancel-edit {
+    cursor: pointer;
+}
+
+.admin-alert {
+    margin: 15px 0;
+}
+
+@media(max-width: 650px) {
+    .admin-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-item-actions {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .admin-tabs {
+        overflow-x: auto;
+    }
+
+    .service-admin-form {
+        padding: 20px;
+    }
+}
